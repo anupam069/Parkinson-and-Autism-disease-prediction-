@@ -1,0 +1,8 @@
+venv/
+.ipynb_checkpoints/
+models/
+data/
+*.zip
+*.pkl
+*.h5
+*.sav

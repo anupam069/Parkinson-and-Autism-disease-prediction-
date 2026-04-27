@@ -1,0 +1,12 @@
+streamlit-option-menu==0.3.2
+scikit-learn
+joblib
+pandas
+scikit-learn
+seaborn
+matplotlib
+numpy
+plotly
+opencv-python
+pillow
+tensorflow
